@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last Local by Aarav Mehta | New Hindi Indie Single</title>
+<meta name="description" content="Last Local is a Hindi indie single about the last train home to Vasai. Listen to the demo, read the lyrics and see the credits.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314352b'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23e8b44a' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23f6efdd'/%3E%3C/svg%3E">
+<style>
+:root{--cream:#f6efdd;--paper:#fffaf0;--green:#14352b;--green2:#1d4a3a;--gold:#e8b44a;--ink:#1c2420;--muted:#5c665f;--line:#ddd2b8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+.wrap{max-width:1060px;margin:0 auto;padding:22px 20px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.top b{color:var(--green);letter-spacing:.08em}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;padding:38px 0 26px}
+.kicker{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--green2);font-weight:700}
+h1{font-size:clamp(40px,6vw,64px);line-height:.98;margin:12px 0 14px;color:var(--green);font-weight:700}
+.sub{font-size:18px;line-height:1.55;color:#39443d;max-width:520px;margin:0}
+.meta{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:18px;display:flex;gap:18px;flex-wrap:wrap}
+.cover{background:var(--green);border-radius:18px;padding:16px;margin:0;box-shadow:0 18px 40px rgba(20,53,43,.22)}
+.cover svg{display:block;width:100%;height:auto;border-radius:10px}
+.covercap{display:flex;justify-content:space-between;color:#e9dfc4;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:12px 2px 2px}
+.player{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:8px}
+.prow{display:flex;align-items:center;gap:16px}
+.play{flex:0 0 auto;width:58px;height:58px;border-radius:50%;border:2px solid var(--green);background:var(--gold);color:var(--green);font-size:20px;cursor:pointer;transition:transform .12s ease,box-shadow .12s ease;box-shadow:0 4px 0 var(--green)}
+.play:active{transform:translateY(3px);box-shadow:0 1px 0 var(--green)}
+.ptitle{font-size:20px;color:var(--green)} .partist{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:3px}
+.wave{flex:1;display:flex;align-items:center;gap:3px;height:44px;overflow:hidden}
+.wave i{flex:1;background:#b9c4b2;border-radius:3px;min-height:5px;transition:background .2s}
+.wave i.on{background:var(--green2)}
+body.playing .wave i.on{animation:pulse .7s ease-in-out infinite alternate}
+@keyframes pulse{from{transform:scaleY(.72)}to{transform:scaleY(1.12)}}
+.stations{margin-top:18px}
+.track{position:relative;height:4px;background:#e3d8bd;border-radius:4px}
+.fill{position:absolute;left:0;top:0;height:100%;width:0;background:var(--green2);border-radius:4px}
+.dot{position:absolute;top:50%;width:11px;height:11px;border-radius:50%;background:var(--paper);border:3px solid var(--green2);transform:translate(-50%,-50%)}
+.slabels{display:flex;justify-content:space-between;font-family:Arial,sans-serif;font-size:11px;color:var(--muted);margin-top:9px;letter-spacing:.04em}
+.times{display:flex;justify-content:space-between;font-family:Arial,sans-serif;font-size:12px;color:var(--muted);margin-top:6px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.btn{font-family:Arial,sans-serif;font-size:14px;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:10px;border:2px solid var(--green);transition:transform .12s ease,box-shadow .12s ease}
+.btn.primary{background:var(--green);color:#fff;box-shadow:0 4px 0 #0b211a}.btn.ghost{background:transparent;color:var(--green);box-shadow:0 4px 0 var(--line)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--green)}
+.note{font-family:Arial,sans-serif;font-size:12px;color:var(--muted);margin-top:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h2{font-size:15px;font-family:Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--green2);margin:0 0 12px}
+.card p{line-height:1.65;margin:0;color:#39443d}
+.lyrics{font-style:italic;font-size:17px}
+.credits{font-family:Arial,sans-serif;font-size:14px;line-height:1.9;color:#39443d}
+.credits b{color:var(--green);display:inline-block;min-width:92px}
+footer{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-family:Arial,sans-serif;font-size:12px;color:var(--muted)}
+.reveal{animation:fade .7s ease both}.reveal2{animation:fade .7s .12s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:26px}.grid{grid-template-columns:1fr}.wave{display:none}h1{font-size:44px}.wrap{padding:18px 16px 34px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="top"><span><b>Aarav Mehta</b></span><span>New single · 16 Jan 2027</span></header>
+
+  <section class="hero">
+    <div class="reveal">
+      <div class="kicker">Hindi indie · One train home</div>
+      <h1>Last Local</h1>
+      <p class="sub">The last train out of the city, a window full of lights, and one person still awake enough to hope. A quiet song for everyone who has ever counted stations to stay awake.</p>
+      <div class="meta"><span>2 min 47 sec</span><span>Hindi</span><span>Demo player below</span></div>
+      <div class="actions">
+        <a class="btn primary" href="#player">Listen to the demo</a>
+        <a class="btn ghost" href="#lyrics">Read the lyrics</a>
+      </div>
+      <p class="note">Streaming links go live on release day. No sign up, no email box on this page.</p>
+    </div>
+
+    <figure class="cover reveal2" aria-label="Cover art: a train window at night">
+      <svg viewBox="0 0 520 520" role="img" aria-label="Train window at night with city lights and a moon">
+        <rect width="520" height="520" fill="#0f2a21"/>
+        <rect x="42" y="42" width="436" height="436" rx="26" fill="#173d30"/>
+        <rect x="70" y="70" width="380" height="300" rx="18" fill="#10241e"/>
+        <circle cx="382" cy="128" r="30" fill="#f2d492"/>
+        <circle cx="368" cy="120" r="26" fill="#10241e" opacity=".28"/>
+        <g fill="#e8b44a"><circle cx="118" cy="300" r="5"/><circle cx="160" cy="322" r="4"/><circle cx="214" cy="296" r="6"/><circle cx="270" cy="326" r="4"/><circle cx="326" cy="302" r="5"/><circle cx="392" cy="324" r="4"/><circle cx="132" cy="238" r="3"/><circle cx="238" cy="226" r="3"/><circle cx="342" cy="244" r="3"/></g>
+        <g stroke="#d8e2cf" stroke-width="3" opacity=".75"><path d="M70 348 L450 318"/><path d="M70 366 L450 340"/></g>
+        <g fill="#0b1d17"><rect x="96" y="272" width="34" height="76"/><rect x="182" y="252" width="42" height="96"/><rect x="292" y="266" width="36" height="82"/><rect x="366" y="282" width="30" height="66"/></g>
+        <rect x="70" y="370" width="380" height="14" rx="7" fill="#e8b44a"/>
+        <text x="70" y="432" fill="#f6efdd" font-family="Georgia,serif" font-size="42">Last Local</text>
+        <text x="72" y="460" fill="#cdbf9d" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">AARAV MEHTA</text>
+      </svg>
+      <figcaption class="covercap"><span>Cover · Night window</span><span>16.01.2027</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="player" id="player" aria-label="Song player">
+    <div class="prow">
+      <button class="play" id="playBtn" aria-label="Play demo">&#9654;</button>
+      <div><div class="ptitle">Last Local (demo)</div><div class="partist">Aarav Mehta · generated demo tone, full song on release</div></div>
+      <div class="wave" id="wave" aria-hidden="true"></div>
+    </div>
+    <div class="stations">
+      <div class="track"><div class="fill" id="fill"></div>
+        <span class="dot" style="left:0%"></span><span class="dot" style="left:25%"></span><span class="dot" style="left:50%"></span><span class="dot" style="left:75%"></span><span class="dot" style="left:100%"></span>
+      </div>
+      <div class="slabels"><span>Churchgate</span><span>Dadar</span><span>Andheri</span><span>Borivali</span><span>Vasai</span></div>
+      <div class="times"><span id="cur">0:00</span><span>2:47</span></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <article class="card"><h2>About the song</h2><p>Written after a late shift and a slow ride home. The song stays small on purpose: one guitar, one voice, and the sound of a train that is in no hurry to reach.</p></article>
+    <article class="card" id="lyrics"><h2>Lyrics</h2><p class="lyrics">Aakhri local, khidki wali seat,<br>sheher ki roshni peeche reh gayi.<br>Station gin gin kar jaagta raha,<br>ghar ki gali ab paas aa gayi.</p></article>
+    <article class="card"><h2>Credits</h2><div class="credits"><div><b>Vocals</b> Aarav Mehta</div><div><b>Music</b> Aarav Mehta</div><div><b>Mix</b> Studio Nine</div><div><b>Cover</b> Hand drawn, SVG</div></div></article>
+  </section>
+
+  <footer><span>Last Local · Aarav Mehta · 2027</span><span>Made for one screen, phone first.</span></footer>
+</main>
+<script>
+const DURATION=167;let playing=false,elapsed=0,timer=null,audio=null,oscNodes=[];
+const wave=document.getElementById('wave');const bars=[];
+for(let i=0;i<42;i++){const b=document.createElement('i');b.style.height=(8+Math.abs(Math.sin(i*.55))*34)+'px';b.style.animationDelay=(i%7)*.07+'s';wave.appendChild(b);bars.push(b);}
+const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function render(){const p=elapsed/DURATION;document.getElementById('fill').style.width=(p*100)+'%';document.getElementById('cur').textContent=fmt(elapsed);bars.forEach((b,i)=>b.classList.toggle('on',i/42<=p));}
+function startTone(){try{audio=audio||new(window.AudioContext||window.webkitAudioContext)();const notes=[196,246.94,293.66,392];notes.forEach((f,i)=>{const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=f;g.gain.value=.035/(i+1);o.connect(g).connect(audio.destination);o.start();oscNodes.push(o);});}catch(e){}}
+function stopTone(){oscNodes.forEach(o=>{try{o.stop()}catch(e){}});oscNodes=[];}
+document.getElementById('playBtn').addEventListener('click',function(){
+  playing=!playing;document.body.classList.toggle('playing',playing);
+  this.innerHTML=playing?'&#10073;&#10073;':'&#9654;';this.setAttribute('aria-label',playing?'Pause demo':'Play demo');
+  if(playing){startTone();timer=setInterval(()=>{elapsed+=.25;if(elapsed>=DURATION){elapsed=DURATION;playing=false;document.body.classList.remove('playing');stopTone();clearInterval(timer);document.getElementById('playBtn').innerHTML='&#9654;';}render();},250);}
+  else{stopTone();clearInterval(timer);}
+});
+render();
+</script>
+</body>
+</html>
